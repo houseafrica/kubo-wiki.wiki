@@ -1,7 +1,7 @@
 This document contains the coding guidelines for the Project Kubo. It contains four major sections:
 
 * [Style Guidelines](#style-guidelines), on how to organize your source code.
-* [Development Workflow](#dev-workflow) discusses how our workflow has changed now that Mono is hosted on GitHub.
+* [Development Workflow](#dev-workflow) discusses the project workflow
 * [Source Code Control](#source-control) details our source code control methods.
 * [Best Practices](#best-practices), used in the project.
 
