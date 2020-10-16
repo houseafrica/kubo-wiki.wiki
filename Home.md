@@ -11,6 +11,6 @@ This wiki is the main source of documentation for developers working with (or co
 
 ## Questions or need help?
 
-Contact a member of the [kubo-devs](#) team to get in touch.
+Contact a member of the [kubo-dev](#) team to get in touch.
 
 ***Project Manager***: [samshal](https://github.com/samshal)
