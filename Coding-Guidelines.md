@@ -29,8 +29,9 @@ This takes precious space, instead write it like this:
 
 ``` php
 for (i = 0; i < 10; i++) {
-    if (!something (i))
+    if (!something (i)) {
         continue;
+    }
     do_more ();
 }
 ```
