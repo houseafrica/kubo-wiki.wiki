@@ -7,9 +7,9 @@ This document contains the coding guidelines for the Project Kubo. It contains f
 
 Style Guidelines
 ================
-In order to keep the code consistent, please use the following conventions. From here on `good’ and `bad’ are used to attribute things that would make the coding style match, or not match. It is not a judgment call on your coding abilities, but more of a style and look call. Please try to follow these guidelines to ensure prettiness.
+In order to keep the code consistent, please use the following conventions. From here on `good` and `bad` are used to attribute things that would make the coding style match, or not match. It is not a judgment call on your coding abilities, but more of a style and look call. Please try to follow these guidelines to ensure prettiness.
 
-You may also wish to read the [this guide](https://isobar-us.github.io/code-standards/) as well, however the guidelines below take precedent for Project Kubo if there is a conflict.
+You may also wish to read [this guide](https://isobar-us.github.io/code-standards/) as well, however the guidelines below take precedence for Project Kubo if there is a conflict.
 
 Indentation
 -----------
