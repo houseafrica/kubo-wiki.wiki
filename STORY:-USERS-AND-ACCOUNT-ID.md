@@ -27,7 +27,7 @@
 | --- | -------------| ---------| ----------| --------|
 | 1   | **E**001/1/1 | &check;  | &cross;   | &cross; |
 | 2   | **E**001/1/2 | &check;  | &cross;   | &cross; |
-| 3   | **E**001/1/3 | &cross;  | &cross;   | &cross; |
+| 3   | **E**001/1/3 | &check;  | &cross;   | &cross; |
 | 4   | **P**001/1/1 | &cross;  | &cross;   | &cross; |
 | 5   | **P**001/1/2 | &cross;  | &cross;   | &cross; |
 | 6   | **P**001/1/3 | &cross;  | &cross;   | &cross; |
