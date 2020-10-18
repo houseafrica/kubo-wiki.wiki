@@ -1,4 +1,4 @@
-## STORY ID: *001*
+## STORY ID: *001* [View Implementation](#implementation)
 
 ### ENTITY #001/1: USERS and ACCOUNT ID
 
