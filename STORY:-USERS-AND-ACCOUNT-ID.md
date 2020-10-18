@@ -1,4 +1,4 @@
-## STORY ID: *001* ([View Implementation](#implementation))
+## STORY ID: *001* ([View Implementation Progress](#implementation-progress))
 
 ### ENTITY #001/1: USERS and ACCOUNT ID
 
@@ -21,7 +21,7 @@
 
 ---
 
-## IMPLEMENTATION
+## IMPLEMENTATION PROGRESS
 
 | S/N | ITEM_ID      | BACK END | FRONT END | AUDITED |
 | --- | -------------| ---------| ----------| --------|
