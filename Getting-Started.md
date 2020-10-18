@@ -4,3 +4,4 @@ Technical Stuff
 ---------------
 
 * [[Coding Guidelines]]
+* [[Development Environment Setup]]
